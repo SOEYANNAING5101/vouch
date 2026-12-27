@@ -2,8 +2,6 @@
 
 **Escrow for deals between strangers.** The buyer's money is held by Vouch until they confirm the item arrived, so neither side has to go first.
 
-**[Live demo →](https://united-bank-five.vercel.app)**
-
 > **This is a portfolio demo.** Payments run in **Stripe test mode**. No real money moves and no card is ever charged. Use test card `4242 4242 4242 4242` with any future date and any CVC.
 
 <p align="center">
@@ -94,8 +92,8 @@ Each transition writes a row to `deal_events`: who acted (buyer, seller, system 
 You'll need Node 24, a PostgreSQL database, and test-mode keys for Clerk and Stripe.
 
 ```bash
-git clone https://github.com/SOEYANNAING5101/united_bank.git
-cd united_bank
+git clone https://github.com/SOEYANNAING5101/vouch.git
+cd vouch
 ```
 
 **Backend**
